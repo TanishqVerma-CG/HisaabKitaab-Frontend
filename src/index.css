@@ -163,6 +163,7 @@ tr:nth-child(even) td {
   border-radius: 3px;
   padding: 16px;
   margin-bottom: 16px;
+  overflow-x: auto;
 }
 
 /* Modal */
@@ -186,6 +187,7 @@ tr:nth-child(even) td {
   border-radius: 3px;
   padding: 20px;
   width: 460px;
+  max-width: calc(100vw - 32px);
   max-height: 90vh;
   overflow-y: auto;
 }
@@ -204,4 +206,38 @@ tr:nth-child(even) td {
   margin-top: 16px;
   padding-top: 12px;
   border-top: 1px solid #eee;
+}
+
+/* ── Global mobile responsive ── */
+@media (max-width: 768px) {
+  .page-header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .card {
+    padding: 12px 10px;
+  }
+
+  th, td {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+
+  .btn {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .modal {
+    padding: 16px 14px;
+  }
+
+  .modal-footer {
+    flex-direction: column-reverse;
+  }
+
+  .modal-footer button {
+    width: 100%;
+  }
 }

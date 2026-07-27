@@ -13,6 +13,21 @@
   align-items: flex-end;
 }
 
+@media (max-width: 600px) {
+  .add-item-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .add-btn-wrap {
+    padding-bottom: 0;
+  }
+
+  .add-btn-wrap .btn {
+    width: 100%;
+  }
+}
+
 .add-btn-wrap {
   padding-bottom: 1px;
 }

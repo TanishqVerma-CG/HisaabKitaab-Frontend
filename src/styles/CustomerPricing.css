@@ -4,6 +4,8 @@
   align-items: center;
   font-size: 13px;
   color: #444;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .price-input {
