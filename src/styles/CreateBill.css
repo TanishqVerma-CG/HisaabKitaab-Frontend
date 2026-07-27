@@ -1,0 +1,96 @@
+.step-label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-bottom: 10px;
+}
+
+.add-item-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.add-btn-wrap {
+  padding-bottom: 1px;
+}
+
+.qty-input {
+  width: 75px;
+  padding: 4px 6px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 13px;
+}
+
+.qty-input:focus {
+  outline: none;
+  border-color: #1a73e8;
+}
+
+.bill-totals-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+.totals-table {
+  width: auto;
+  border: none;
+}
+
+.totals-table td {
+  border: none;
+  padding: 4px 10px;
+  font-size: 13px;
+}
+
+.totals-table td:first-child {
+  color: #555;
+  padding-right: 24px;
+}
+
+.totals-table td:last-child {
+  text-align: right;
+  min-width: 110px;
+}
+
+.grand-row td {
+  border-top: 2px solid #555;
+  padding-top: 8px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* Success screen */
+
+.bill-done {
+  max-width: 480px;
+}
+
+.bill-done-title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #188038;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.bill-summary-table {
+  width: 100%;
+}
+
+.bill-summary-table td {
+  border: none;
+  padding: 6px 8px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 13px;
+}
+
+.bill-summary-table td:first-child {
+  color: #666;
+  width: 140px;
+}
