@@ -117,7 +117,7 @@ function Products() {
             <form onSubmit={handleSubmit(onSubmit)}>
               <div className="form-group">
                 <label>Product Name *</label>
-                <input {...register('name', { required: 'Product name is required' })} placeholder="e.g. Rice, Sugar, Oil" />
+                <input {...register('name', { required: 'Product name is required' })} placeholder="e.g. Taps, Washbasins, sinks..." />
                 {errors.name && <span className="error-text">{errors.name.message}</span>}
               </div>
 
