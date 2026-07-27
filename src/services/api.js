@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: "https://localhost:7004/api",
+  baseURL: 'https://billing-backend.onrender.com/api',
   headers: {
     'Content-Type': 'application/json',
   },

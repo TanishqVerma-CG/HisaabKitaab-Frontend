@@ -6,9 +6,8 @@ export default defineConfig({
   server: {
     proxy: {
       '/api': {
-        target: 'https://localhost:7000',
+        target: 'https://billing-backend.onrender.com',
         changeOrigin: true,
-        secure: false, // allow .NET dev self-signed cert
       },
     },
   },
